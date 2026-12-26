@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tipe dan Harga Rumah Lembayung Raya</title>
+<meta name="description" content="Bandingkan luas, jumlah kamar, harga, dan cicilan tipe Kirana, Nirmala, dan Pradana.">
+<meta property="og:title" content="Tipe dan Harga Rumah Lembayung Raya">
+<meta property="og:description" content="Bandingkan luas, jumlah kamar, harga, dan cicilan tipe Kirana, Nirmala, dan Pradana.">
+<meta property="og:image" content="foto/hero.webp">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#16215B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2316215B' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF5C42' d='M6 17 16 7l10 10z'/%3E%3Cpath fill='%23E1EBF7' d='M6 19h20v6H6z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/halaman.css">
+<link rel="expect" href="#isi" blocking="render">
+<script src="js/pindah.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha384-e98MX/fxZrUXA/6T+aCptryLfHgR2FpEmWxDbbPloHT0Qg79dEXKdLJ/iwD2lzxs" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js" integrity="sha384-RQrdVij4tV17GVCNldm7ZbzebBRU7iihAQXwoA4F85FcNnzI8ONL7CQz4U/GWj1D" crossorigin="anonymous"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/umum.js"></script>
+<script defer src="js/halaman.js"></script>
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+
+<!-- kepala -->
+<p class="pita-contoh" data-contoh>Contoh template. Proyek, harga, dan unit di sini tidak nyata.</p>
+<header class="kepala">
+  <a class="logo" href="index.html">Lembayung Raya</a>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="tipe.html" aria-current="page">Tipe rumah</a>
+    <a href="fasilitas.html">Fasilitas</a>
+    <a href="lokasi.html">Lokasi</a>
+    <a href="kpr.html">Simulasi KPR</a>
+    <a href="legalitas.html">Legalitas</a>
+  </nav>
+  <a class="ajak" href="kontak.html">
+    <svg viewBox="0 0 44 40" aria-hidden="true">
+      <path class="a-atap" d="M1 18 22 2l21 16z"/><path class="a-dinding" d="M6 18h32v20H6z"/><path class="a-cahaya" d="M16 21h12v17H16z"/>
+      <g class="a-tamu"><circle cy="25.5" r="2.8"/><path d="M-3 29.5h6V38h-6z"/></g>
+      <path class="a-pintu" d="M16 21h12v17H16z"/>
+    </svg>
+    <span class="a-teks"><span><i>Jadwalkan </i>survei</span><span id="status-kantor" aria-hidden="true">Buka 09.00 sampai 17.00</span></span>
+  </a>
+  <button id="tombol-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main id="isi">
+<!-- Geser batas cicilan: rumah yang di luar batas kembali menjadi gambar kerja (js/halaman.js) -->
+<section class="banding" id="banding">
+  <div class="banding-atas">
+    <h1>Bandingkan tiga tipe rumah</h1>
+    <form id="form-banding">
+      <label class="kolom">Cicilan paling besar <output id="label-batas"></output><span class="bergaris" style="--bagian:8;--besar:4"><input type="range" name="batas" min="4" max="12" step="0.5" value="12"><span class="skala" aria-hidden="true"><i>4</i><i>6</i><i>8</i><i>10</i><i>12 juta</i></span></span></label>
+      <fieldset><legend>Kamar tidur paling sedikit</legend><div class="pilihan"><label><input type="radio" name="kamar" value="2" checked><span>2 kamar</span></label><label><input type="radio" name="kamar" value="3"><span>3 kamar</span></label><label><input type="radio" name="kamar" value="4"><span>4 kamar</span></label></div></fieldset>
+    </form>
+  </div>
+  <p class="hasil-banding" id="hasil-banding" aria-live="polite">Ketiga tipe cocok</p>
+  <div class="deret"><a class="banding-rumah b-kirana" href="tipe-kirana.html" data-rumah="kirana"><span class="tumpuk"><img class="garis" src="foto/garis-kirana.webp" width="1100" height="515" alt=""><img class="jadi" src="foto/tipe-kirana-siang.webp" width="1100" height="515" alt="Contoh rumah satu lantai dengan carport dan pagar hitam"></span><b>Kirana</b><span class="banding-harga"><span data-harga="kirana"></span>, cicilan <span data-cicilan="kirana"></span></span></a><a class="banding-rumah b-nirmala" href="tipe-nirmala.html" data-rumah="nirmala"><span class="tumpuk"><img class="garis" src="foto/garis-nirmala.webp" width="1300" height="589" alt=""><img class="jadi" src="foto/tipe-nirmala-siang.webp" width="1300" height="589" alt="Contoh rumah dua lantai berwarna putih"></span><b>Nirmala</b><span class="banding-harga"><span data-harga="nirmala"></span>, cicilan <span data-cicilan="nirmala"></span></span></a><a class="banding-rumah b-pradana" href="tipe-pradana.html" data-rumah="pradana"><span class="tumpuk"><img class="garis" src="foto/garis-pradana.webp" width="1560" height="633" alt=""><img class="jadi" src="foto/tipe-pradana-siang.webp" width="1560" height="633" alt="Contoh rumah dua lantai berlapis kayu dengan carport lebar"></span><b>Pradana</b><span class="banding-harga"><span data-harga="pradana"></span>, cicilan <span data-cicilan="pradana"></span></span></a></div>
+</section>
+<section class="isi-tabel">
+  <h2>Angkanya berdampingan</h2>
+  <div class="gulung" tabindex="0" role="region" aria-label="Tabel perbandingan tipe"><table class="tabel-tipe"><thead><tr><td></td><th scope="col" data-kolom="kirana"><a href="tipe-kirana.html">Kirana</a></th><th scope="col" data-kolom="nirmala"><a href="tipe-nirmala.html">Nirmala</a></th><th scope="col" data-kolom="pradana"><a href="tipe-pradana.html">Pradana</a></th></tr></thead><tbody><tr><th scope="row">Harga mulai</th><td data-kolom="kirana"><span data-harga="kirana"></span></td><td data-kolom="nirmala"><span data-harga="nirmala"></span></td><td data-kolom="pradana"><span data-harga="pradana"></span></td></tr><tr><th scope="row">Cicilan per bulan</th><td data-kolom="kirana"><span data-cicilan="kirana"></span></td><td data-kolom="nirmala"><span data-cicilan="nirmala"></span></td><td data-kolom="pradana"><span data-cicilan="pradana"></span></td></tr><tr><th scope="row">Tanah</th><td data-kolom="kirana">72 m², 6 × 12 m</td><td data-kolom="nirmala">84 m², 7 × 12 m</td><td data-kolom="pradana">120 m², 8 × 15 m</td></tr><tr><th scope="row">Bangunan</th><td data-kolom="kirana">45 m², 1 lantai</td><td data-kolom="nirmala">78 m², 2 lantai</td><td data-kolom="pradana">110 m², 2 lantai</td></tr><tr><th scope="row">Kamar tidur</th><td data-kolom="kirana">2</td><td data-kolom="nirmala">3</td><td data-kolom="pradana">4, satu di bawah</td></tr><tr><th scope="row">Kamar mandi</th><td data-kolom="kirana">1</td><td data-kolom="nirmala">2</td><td data-kolom="pradana">3</td></tr><tr><th scope="row">Carport</th><td data-kolom="kirana">1 mobil</td><td data-kolom="nirmala">1 mobil</td><td data-kolom="pradana">2 mobil</td></tr><tr><th scope="row">Listrik</th><td data-kolom="kirana">1.300 VA</td><td data-kolom="nirmala">2.200 VA</td><td data-kolom="pradana">3.500 VA</td></tr><tr><th scope="row">Unit tersedia</th><td data-kolom="kirana"><span data-jumlah="kirana"></span></td><td data-kolom="nirmala"><span data-jumlah="nirmala"></span></td><td data-kolom="pradana"><span data-jumlah="pradana"></span></td></tr></tbody></table></div>
+  <p class="catatan">Harga unit tengah per <span class="isi">[tanggal]</span>. Cicilan dihitung dengan uang muka 10%, tenor 15 tahun, dan bunga 7,5% per tahun. <a class="tautan" href="kpr.html">Ubah hitungannya</a></p>
+</section>
+<!-- Tiga kavling digambar pada skala yang sama, dalam meter -->
+<section class="skala-kavling">
+  <div><h2>Beda ukuran tanahnya</h2><p>Ketiga kavling digambar pada skala yang sama. Bagian biru adalah bangunannya, sisanya taman dan carport. Sisi bawah menghadap jalan.</p>
+  <p>Tanah Pradana cukup untuk dua mobil bersebelahan. Kirana menyisakan taman belakang yang bisa menjadi dapur atau area jemur.</p></div>
+  <svg viewBox="-1 -2.6 26 19.2" role="img" aria-label="Kavling Kirana 6 kali 12 meter, Nirmala 7 kali 12 meter, Pradana 8 kali 15 meter">
+    <g data-petak="kirana"><rect class="tanah" x="0" y="3" width="6" height="12"/><path class="bangun" d="M0 4.5h6v6H3v3H0z"/><text x="3" y="2.3">6 m</text><text class="nama" x="3" y="16.4">Kirana</text></g>
+    <g data-petak="nirmala"><rect class="tanah" x="7.6" y="3" width="7" height="12"/><path class="bangun" d="M7.6 6.25h7v4h-3v2.75h-4z"/><text x="11.1" y="2.3">7 m</text><text class="nama" x="11.1" y="16.4">Nirmala</text></g>
+    <g data-petak="pradana"><rect class="tanah" x="16.2" y="0" width="8" height="15"/><path class="bangun" d="M16.2 3.125h8v6.875h-8z"/><text x="20.2" y="-.7">8 m</text><text class="nama" x="20.2" y="16.4">Pradana</text></g>
+  </svg>
+</section>
+<section class="ajakan"><h2>Lihat ketiganya dalam satu kunjungan</h2><p>Rumah contoh bisa dimasuki setiap hari pukul <span data-jam-kantor></span>.</p><div class="aksi"><a class="tombol" href="kontak.html">Jadwalkan survei</a><a class="tautan" href="https://wa.me/" data-wa="Halo, saya ingin membandingkan tipe rumah di Lembayung Raya.">Tanya lewat WhatsApp</a></div></section>
+</main>
+
+<!-- kaki -->
+<footer class="kaki">
+  <p class="logo">Lembayung Raya</p>
+  <p>Dikembangkan oleh <span class="isi">[nama PT]</span>. Kantor pemasaran di <span class="isi">[alamat]</span>.<br>WhatsApp <span class="isi">[nomor]</span>, email <span class="isi">[email]</span>, Instagram <span class="isi">[nama akun]</span>.<br><a class="tautan" href="https://wa.me/" data-wa="Halo, saya ingin tahu tentang rumah di Lembayung Raya.">Chat marketing lewat WhatsApp</a></p>
+  <nav class="kaki-menu" aria-label="Semua halaman"><a href="tipe.html">Tipe rumah</a><a href="fasilitas.html">Fasilitas</a><a href="lokasi.html">Lokasi</a><a href="galeri.html">Galeri</a><a href="kpr.html">Simulasi KPR</a><a href="legalitas.html">Legalitas</a><a href="berita.html">Berita dan panduan</a><a href="tentang.html">Tentang kami</a><a href="kontak.html">Kontak</a><a href="privasi.html">Kebijakan privasi</a></nav>
+  <p class="catatan">Harga, promo, dan ketersediaan unit dapat berubah. Model 3D, denah, dan foto adalah ilustrasi, hasil bangunan dapat berbeda. Foto dari Unsplash. © <span id="tahun">2026</span> <span class="isi">[nama PT]</span></p>
+</footer>
+</body>
+</html>

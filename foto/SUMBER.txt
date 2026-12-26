@@ -1,0 +1,40 @@
+Foto dari Unsplash, Unsplash License (gratis, termasuk komersial). Hanya ilustrasi: ganti dengan foto proyek asli.
+
+hero.webp  https://images.unsplash.com/photo-1796152479417-001ed5a195b4  (A modern house with wooden doors and windows surrounded by lush green tropical plants)
+kirana.webp  https://images.unsplash.com/photo-1790213680570-79cb3f02d4d2  (A modern house with a concrete facade, wooden accents, and a black metal gate)
+nirmala.webp  https://images.unsplash.com/photo-1777115470242-9b21d2c67729  (Modern two-story house with clean lines and large windows)
+pradana.webp  https://images.unsplash.com/photo-1760067537275-29871b27a653  (Modern wooden house with large windows and carport)
+kawasan.webp  https://images.unsplash.com/photo-1578854959361-613d935dc1c4  (brown concrete houses)
+ruang-keluarga.webp  https://images.unsplash.com/photo-1721989516956-a9b06801038f  (A kitchen with a wooden table surrounded by hanging lights)
+dapur.webp  https://images.unsplash.com/photo-1502005097973-6a7082348e28  (white wooden kitchen island and cupboard cabinets near glass panel door)
+kamar.webp  https://images.unsplash.com/photo-1613553474179-e1eda3ea5734  (white bed near glass sliding door)
+kolam.webp  https://images.unsplash.com/photo-1753194931716-1add84f0b6ae  (A pool area with loungers and palm trees)
+taman-bermain.webp  https://images.unsplash.com/photo-1759776050712-2b7880af8cd4  (Colorful playground with slides and climbing structures)
+jalur.webp  https://images.unsplash.com/photo-1615141035304-074145b2dde4  (green grass field with trees during daytime)
+progres.webp  https://images.unsplash.com/photo-1593786267440-550458cc882a  (brown brick building during daytime)
+survei.webp  https://images.unsplash.com/photo-1796152481054-268a62811dfd  (A modern house with wooden siding and large windows surrounded by palm trees)
+
+fas-kolam.webp  https://images.unsplash.com/photo-1753194931716-1add84f0b6ae
+fas-bermain.webp  https://images.unsplash.com/photo-1759776050712-2b7880af8cd4
+fas-jalur.webp  https://images.unsplash.com/photo-1615141035304-074145b2dde4
+fas-musala.webp  https://images.unsplash.com/photo-1694983306082-da0d081ce723
+fas-ruang-warga.webp  https://images.unsplash.com/photo-1778086170602-f40da010e5fb
+fas-gerbang.webp  https://images.unsplash.com/photo-1775112077888-8fa36e9bbc51
+
+tipe-kirana-*.webp, tipe-nirmala-*.webp, tipe-pradana-*.webp: foto kirana, nirmala, dan pradana di atas, langitnya dibuang, lalu dibuat lapis siang, gelap, dan lampu
+garis-kirana.webp, garis-nirmala.webp, garis-pradana.webp: garis tepi dari tipe-*-siang.webp, dibuat dengan ffmpeg edgedetect (gambar kerja di Simulasi KPR). Ganti foto tipe = buat ulang garisnya
+awan.webp: awan dari foto nirmala. bintang.webp: dibuat sendiri. jalan-siang.webp dan jalan-malam.webp: trotoar dan aspal dari foto kirana
+
+langkah-survei.webp  https://images.unsplash.com/photo-1586638826140-df1f2c38a17f  (man in blue crew neck t-shirt and woman in gray t-shirt)
+langkah-pesan.webp  https://images.unsplash.com/photo-1608303588026-884930af2559  (people reviewing architectural blueprints on desk)
+langkah-kpr.webp  https://images.unsplash.com/photo-1562564055-71e051d33c19  (woman signing on white printer paper beside woman about to touch the documents)
+langkah-akad.webp  https://images.unsplash.com/photo-1521791055366-0d553872125f  (person writing on white paper)
+langkah-kunci.webp  https://images.unsplash.com/photo-1741156386380-0236c72eb6f9  (Hausschlüssel vor dem Eingang haltend)
+meja.webp  https://images.unsplash.com/photo-1787472742120-4977f886aa2a  (A laptop with a blank screen, glasses, and a small case on a wooden desk)
+tanya-biaya.webp  https://images.unsplash.com/photo-1587145820266-a5951ee6f620  (white calculator on white table)
+tanya-kpr.webp  https://images.unsplash.com/photo-1775163024488-e88e4a71179f  (Two people reviewing documents at a table)
+tanya-tunai.webp  https://images.unsplash.com/photo-1562770584-eaf50b017307  (grauer Schlüssel)
+tanya-huni.webp  https://images.unsplash.com/photo-1581573950452-5a438c5f390f  (woman in blue denim jacket standing beside woman in black shirt)
+tanya-renovasi.webp  https://images.unsplash.com/photo-1581094488379-6a10d04c0f04  (Two people in blue uniforms pointing at a printed map on a table)
+
+survei-rumah, survei-kirana, survei-nirmala, survei-pradana, survei-kawasan (.webp): potongan tegak dari foto survei, kirana, nirmala, pradana, dan kawasan

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulasi KPR Lembayung Raya</title>
+<meta name="description" content="Hitung estimasi cicilan per bulan dan lihat berkas KPR yang perlu disiapkan.">
+<meta property="og:title" content="Simulasi KPR Lembayung Raya">
+<meta property="og:description" content="Hitung estimasi cicilan per bulan dan lihat berkas KPR yang perlu disiapkan.">
+<meta property="og:image" content="foto/hero.webp">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#16215B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2316215B' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF5C42' d='M6 17 16 7l10 10z'/%3E%3Cpath fill='%23E1EBF7' d='M6 19h20v6H6z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/halaman.css">
+<link rel="expect" href="#isi" blocking="render">
+<script src="js/pindah.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha384-e98MX/fxZrUXA/6T+aCptryLfHgR2FpEmWxDbbPloHT0Qg79dEXKdLJ/iwD2lzxs" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js" integrity="sha384-RQrdVij4tV17GVCNldm7ZbzebBRU7iihAQXwoA4F85FcNnzI8ONL7CQz4U/GWj1D" crossorigin="anonymous"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/umum.js"></script>
+<script defer src="js/kpr.js"></script>
+<script defer src="js/halaman.js"></script>
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+
+<!-- kepala -->
+<p class="pita-contoh" data-contoh>Contoh template. Proyek, harga, dan unit di sini tidak nyata.</p>
+<header class="kepala">
+  <a class="logo" href="index.html">Lembayung Raya</a>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="tipe.html">Tipe rumah</a>
+    <a href="fasilitas.html">Fasilitas</a>
+    <a href="lokasi.html">Lokasi</a>
+    <a href="kpr.html" aria-current="page">Simulasi KPR</a>
+    <a href="legalitas.html">Legalitas</a>
+  </nav>
+  <a class="ajak" href="kontak.html">
+    <svg viewBox="0 0 44 40" aria-hidden="true">
+      <path class="a-atap" d="M1 18 22 2l21 16z"/><path class="a-dinding" d="M6 18h32v20H6z"/><path class="a-cahaya" d="M16 21h12v17H16z"/>
+      <g class="a-tamu"><circle cy="25.5" r="2.8"/><path d="M-3 29.5h6V38h-6z"/></g>
+      <path class="a-pintu" d="M16 21h12v17H16z"/>
+    </svg>
+    <span class="a-teks"><span><i>Jadwalkan </i>survei</span><span id="status-kantor" aria-hidden="true">Buka 09.00 sampai 17.00</span></span>
+  </a>
+  <button id="tombol-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main id="isi">
+<section class="kpr" id="kpr">
+  <div class="kpr-angka">
+    <div class="judul-kpr"><h1>Simulasi KPR per bulan</h1><span class="beda" id="beda-cicilan" aria-hidden="true"></span></div>
+    <p class="besar" id="hasil-cicilan" aria-hidden="true">Rp 5.715.031</p>
+    <p class="simpan" id="hasil-suara" aria-live="polite"></p>
+  </div>
+  <div class="kpr-gambar">
+    <p>Pinjaman <b id="hasil-pinjaman"></b>, bunga <b id="hasil-bunga"></b> selama <span id="hasil-tenor">15 tahun</span>.</p>
+    <div class="rumah-kpr" id="rumah-kpr">
+      <div class="lapis" aria-hidden="true">
+        <img class="garis" src="foto/garis-kirana.webp" width="1100" height="515" loading="lazy" decoding="async" alt="">
+        <span class="jadi"><img class="siang" src="foto/tipe-kirana-siang.webp" width="1100" height="515" loading="lazy" decoding="async" alt=""><img class="gelap" src="foto/tipe-kirana-gelap.webp" width="1100" height="515" loading="lazy" decoding="async" alt=""><img class="lampu" src="foto/tipe-kirana-lampu.webp" width="1100" height="515" loading="lazy" decoding="async" alt=""></span>
+      </div>
+      <p class="batas"><span id="label-isi">Uang muka 10%</span></p>
+    </div>
+    <div class="grafik-kpr">
+      <div class="kolom-kpr" id="kolom-kpr" aria-hidden="true"><span id="bebas-kpr"></span></div>
+      <span class="penunjuk" aria-hidden="true"></span>
+      <input type="range" id="tahun-kpr" min="0" max="20" step="1" value="5" aria-label="Tahun cicilan">
+      <span class="skala" aria-hidden="true"><i>Akad</i><i>5</i><i>10</i><i>15</i><i>20 th</i></span>
+    </div>
+    <dl class="rincian">
+      <div><dt id="tahun-ke">Tahun ke-5</dt><dd id="tahun-kalender"></dd></div>
+      <div><dt>Sisa pinjaman</dt><dd id="sisa-kpr"></dd></div>
+      <div class="r-pokok"><dt>Pokok setahun</dt><dd id="pokok-kpr"></dd></div>
+      <div class="r-jasa"><dt>Bunga setahun</dt><dd id="jasa-kpr"></dd></div>
+      <div class="kendali"><button type="button" id="putar-kpr">Putar</button></div>
+    </dl>
+  </div>
+  <form id="form-kpr">
+    <fieldset><legend>Tipe rumah</legend><div class="tipe-kpr" id="tipe-kpr"></div></fieldset>
+    <label class="kolom">Uang muka <output id="label-dp">10%</output><span class="bergaris" style="--bagian:10;--besar:5"><input type="range" name="uangMuka" min="0" max="50" step="5"><span class="skala" aria-hidden="true"><i>0</i><i>10</i><i>20</i><i>30</i><i>40</i><i>50%</i></span></span></label>
+    <fieldset><legend>Tenor</legend><div class="pilihan">
+      <label><input type="radio" name="tenor" value="10"><span>10 tahun <small data-tenor="10"></small></span></label>
+      <label><input type="radio" name="tenor" value="15" checked><span>15 tahun <small data-tenor="15"></small></span></label>
+      <label><input type="radio" name="tenor" value="20"><span>20 tahun <small data-tenor="20"></small></span></label>
+    </div></fieldset>
+    <label class="kolom">Bunga per tahun <output id="label-bunga">7,5%</output><span class="bergaris" style="--bagian:15;--besar:3"><input type="range" name="bunga" min="0" max="15" step="0.1"><span class="skala" aria-hidden="true"><i>0</i><i>5</i><i>10</i><i>15%</i></span></span></label>
+    <a class="tombol" id="kirim-kpr" target="_blank" rel="noopener" href="https://wa.me/">Kirim hitungan ke WhatsApp</a>
+    <p class="catatan">Hitungan memakai bunga tetap selama tenor. Bank menentukan bunga dan persetujuan kredit. Biaya notaris, pajak, dan asuransi belum termasuk. KPR dilayani <span class="isi">[nama bank rekanan]</span>.</p>
+  </form>
+</section>
+<!-- Berkas yang dicentang masuk ke map dan diingat di perangkat pengunjung -->
+<section class="berkas-kpr" data-daftar="kpr" data-kata="siap">
+  <div>
+    <h2>Siapkan berkasnya</h2>
+    <fieldset><legend>Pekerjaan pemohon</legend><div class="pilihan"><label><input type="radio" name="pekerjaan" value="karyawan" checked><span>Karyawan</span></label><label><input type="radio" name="pekerjaan" value="usaha"><span>Wiraswasta</span></label></div></fieldset>
+    <div class="centang-semua"><label class="centang"><input type="checkbox" value="KTP"><span>KTP</span></label><label class="centang"><input type="checkbox" value="Kartu Keluarga"><span>Kartu Keluarga</span></label><label class="centang"><input type="checkbox" value="NPWP"><span>NPWP</span></label><label class="centang"><input type="checkbox" value="Buku nikah, bila sudah menikah"><span>Buku nikah, bila sudah menikah</span></label><div data-untuk="karyawan"><label class="centang"><input type="checkbox" value="Slip gaji 3 bulan terakhir"><span>Slip gaji 3 bulan terakhir</span></label><label class="centang"><input type="checkbox" value="Rekening koran 3 bulan terakhir"><span>Rekening koran 3 bulan terakhir</span></label><label class="centang"><input type="checkbox" value="Surat keterangan kerja"><span>Surat keterangan kerja</span></label></div><div data-untuk="usaha" hidden><label class="centang"><input type="checkbox" value="Dokumen usaha"><span>Dokumen usaha</span></label><label class="centang"><input type="checkbox" value="Laporan keuangan"><span>Laporan keuangan</span></label><label class="centang"><input type="checkbox" value="Rekening koran usaha"><span>Rekening koran usaha</span></label></div></div>
+    <p class="aksi"><a class="tombol" data-kirim-daftar target="_blank" rel="noopener" href="https://wa.me/">Kirim daftar ke WhatsApp</a></p>
+    <p class="catatan">Tiap bank bisa meminta berkas tambahan. Centang Anda hanya tersimpan di perangkat ini.</p>
+  </div>
+  <div class="map-berkas" aria-hidden="true"><span class="map-belakang"></span><span class="tumpukan"></span><span class="map-depan"><b data-hasil="kpr"></b><i></i></span></div>
+</section>
+<section class="tanya">
+  <div>
+    <h2>Pertanyaan tentang KPR</h2>
+    <div class="daftar-tanya">
+      <details open><summary>Harga sudah termasuk pajak dan notaris?</summary><p>Belum. Marketing memberi rinciannya sebelum Anda memesan. <a class="tautan" href="artikel-biaya-membeli-rumah.html">Baca daftar biayanya</a></p></details>
+      <details><summary>Bagaimana kalau KPR ditolak?</summary><p>Kami ajukan ke bank rekanan lain. Bila tetap ditolak, booking fee mengikuti <span class="isi">[isi ketentuan]</span>.</p></details>
+      <details><summary>Bisa beli tunai?</summary><p>Bisa, tunai keras atau bertahap selama <span class="isi">[jumlah]</span> bulan.</p></details>
+      <details><summary>Kapan rumahnya bisa ditempati?</summary><p>Rumah siap huni diserahkan setelah akad. Rumah yang belum dibangun selesai dalam <span class="isi">[jumlah]</span> bulan.</p></details>
+    </div>
+  </div>
+  <div class="foto foto-tanya" id="foto-tanya"><img src="foto/tanya-biaya.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Kalkulator di atas meja"><img src="foto/tanya-kpr.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Dua orang membahas berkas di meja"><img src="foto/tanya-tunai.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Kunci rumah"><img src="foto/tanya-huni.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Keluarga memasang bingkai di ruang tamu baru"></div>
+</section>
+</main>
+
+<!-- kaki -->
+<footer class="kaki">
+  <p class="logo">Lembayung Raya</p>
+  <p>Dikembangkan oleh <span class="isi">[nama PT]</span>. Kantor pemasaran di <span class="isi">[alamat]</span>.<br>WhatsApp <span class="isi">[nomor]</span>, email <span class="isi">[email]</span>, Instagram <span class="isi">[nama akun]</span>.<br><a class="tautan" href="https://wa.me/" data-wa="Halo, saya ingin tahu tentang rumah di Lembayung Raya.">Chat marketing lewat WhatsApp</a></p>
+  <nav class="kaki-menu" aria-label="Semua halaman"><a href="tipe.html">Tipe rumah</a><a href="fasilitas.html">Fasilitas</a><a href="lokasi.html">Lokasi</a><a href="galeri.html">Galeri</a><a href="kpr.html">Simulasi KPR</a><a href="legalitas.html">Legalitas</a><a href="berita.html">Berita dan panduan</a><a href="tentang.html">Tentang kami</a><a href="kontak.html">Kontak</a><a href="privasi.html">Kebijakan privasi</a></nav>
+  <p class="catatan">Harga, promo, dan ketersediaan unit dapat berubah. Model 3D, denah, dan foto adalah ilustrasi, hasil bangunan dapat berbeda. Foto dari Unsplash. © <span id="tahun">2026</span> <span class="isi">[nama PT]</span></p>
+</footer>
+</body>
+</html>

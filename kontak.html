@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontak dan Jadwal Survei Lembayung Raya</title>
+<meta name="description" content="Jadwalkan survei rumah contoh, lihat jam buka, alamat, dan nomor WhatsApp kantor pemasaran.">
+<meta property="og:title" content="Kontak dan Jadwal Survei Lembayung Raya">
+<meta property="og:description" content="Jadwalkan survei rumah contoh, lihat jam buka, alamat, dan nomor WhatsApp kantor pemasaran.">
+<meta property="og:image" content="foto/hero.webp">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#16215B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2316215B' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF5C42' d='M6 17 16 7l10 10z'/%3E%3Cpath fill='%23E1EBF7' d='M6 19h20v6H6z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/halaman.css">
+<link rel="expect" href="#isi" blocking="render">
+<script src="js/pindah.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha384-e98MX/fxZrUXA/6T+aCptryLfHgR2FpEmWxDbbPloHT0Qg79dEXKdLJ/iwD2lzxs" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js" integrity="sha384-RQrdVij4tV17GVCNldm7ZbzebBRU7iihAQXwoA4F85FcNnzI8ONL7CQz4U/GWj1D" crossorigin="anonymous"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/umum.js"></script>
+<script defer src="js/survei.js"></script>
+<script defer src="js/halaman.js"></script>
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+
+<!-- kepala -->
+<p class="pita-contoh" data-contoh>Contoh template. Proyek, harga, dan unit di sini tidak nyata.</p>
+<header class="kepala">
+  <a class="logo" href="index.html">Lembayung Raya</a>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="tipe.html">Tipe rumah</a>
+    <a href="fasilitas.html">Fasilitas</a>
+    <a href="lokasi.html">Lokasi</a>
+    <a href="kpr.html">Simulasi KPR</a>
+    <a href="legalitas.html">Legalitas</a>
+  </nav>
+  <a class="ajak" href="kontak.html">
+    <svg viewBox="0 0 44 40" aria-hidden="true">
+      <path class="a-atap" d="M1 18 22 2l21 16z"/><path class="a-dinding" d="M6 18h32v20H6z"/><path class="a-cahaya" d="M16 21h12v17H16z"/>
+      <g class="a-tamu"><circle cy="25.5" r="2.8"/><path d="M-3 29.5h6V38h-6z"/></g>
+      <path class="a-pintu" d="M16 21h12v17H16z"/>
+    </svg>
+    <span class="a-teks"><span><i>Jadwalkan </i>survei</span><span id="status-kantor" aria-hidden="true">Buka 09.00 sampai 17.00</span></span>
+  </a>
+  <button id="tombol-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main id="isi">
+<section class="kontak" id="kontak">
+  <div class="foto tayang" id="tayang">
+    <img src="foto/survei-rumah.webp" width="1300" height="1500" loading="lazy" decoding="async" alt="Rumah dua lantai dengan pohon palem di halaman depan">
+    <img src="foto/survei-kirana.webp" width="1300" height="1500" loading="lazy" decoding="async" alt="Contoh rumah satu lantai dengan carport">
+    <img src="foto/survei-nirmala.webp" width="1300" height="1500" loading="lazy" decoding="async" alt="Contoh rumah dua lantai berwarna putih">
+    <img src="foto/survei-pradana.webp" width="1300" height="1500" loading="lazy" decoding="async" alt="Contoh rumah dua lantai berlapis kayu">
+    <img src="foto/survei-kawasan.webp" width="1300" height="1500" loading="lazy" decoding="async" alt="Deretan rumah beratap merah dilihat dari udara">
+    <div class="ket-tayang">
+      <p><b>Rumah contoh</b> Masuk dan lihat ruangnya bersama marketing.</p>
+      <p><b>Kirana</b> Satu lantai, mulai <span data-harga="kirana">Rp 685 juta</span>.</p>
+      <p><b>Nirmala</b> Dua lantai, mulai <span data-harga="nirmala">Rp 895 juta</span>.</p>
+      <p><b>Pradana</b> Dua lantai, mulai <span data-harga="pradana">Rp 1,245 miliar</span>.</p>
+      <p><b>Kawasan</b> Berkeliling ke taman dan fasilitasnya.</p>
+      <div class="kendali-tayang"><button type="button" aria-label="Foto Rumah contoh"><i></i></button><button type="button" aria-label="Foto Kirana" data-tipe="Kirana"><i></i></button><button type="button" aria-label="Foto Nirmala" data-tipe="Nirmala"><i></i></button><button type="button" aria-label="Foto Pradana" data-tipe="Pradana"><i></i></button><button type="button" aria-label="Foto Kawasan"><i></i></button><button type="button" id="jeda-tayang">Jeda</button></div>
+    </div>
+  </div>
+  <form id="form-survei" novalidate>
+    <h1>Lihat rumah contohnya langsung</h1>
+    <p>Kantor pemasaran buka setiap hari pukul <span id="jam-kantor">09.00 sampai 17.00</span>.</p>
+    <div class="dua">
+      <div><label class="kolom">Nama lengkap <input name="nama" autocomplete="name" required aria-describedby="galat-nama"></label>
+      <p class="galat" id="galat-nama" role="alert"></p></div>
+      <div><label class="kolom">Nomor WhatsApp <input name="nomor" type="tel" autocomplete="tel" placeholder="0812 xxxx xxxx" required aria-describedby="galat-nomor"></label>
+      <p class="galat" id="galat-nomor" role="alert"></p></div>
+    </div>
+    <fieldset><legend>Tipe yang diminati</legend><div class="pilihan"><label><input type="radio" name="minat" value="Belum tahu" checked><span>Belum tahu</span></label><label><input type="radio" name="minat" value="Kirana"><span>Kirana</span></label><label><input type="radio" name="minat" value="Nirmala"><span>Nirmala</span></label><label><input type="radio" name="minat" value="Pradana"><span>Pradana</span></label></div></fieldset>
+    <fieldset><legend>Tanggal (opsional)</legend>
+      <div class="hari"><div class="pilihan" id="pilih-hari"></div><input name="tanggal" type="date" aria-label="Tanggal lain" aria-describedby="galat-tanggal"></div>
+      <p class="galat" id="galat-tanggal" role="alert"></p>
+    </fieldset>
+    <label class="kolom">Catatan (opsional) <textarea name="catatan" rows="1" placeholder="Datang berempat, ingin tanya KPR"></textarea></label>
+    <div class="kirim"><button class="tombol" type="submit">Kirim jadwal survei</button>
+    <p class="catatan">Membuka WhatsApp dengan pesan yang sudah terisi. Website ini tidak menyimpan data Anda. <a class="tautan" href="privasi.html">Kebijakan privasi</a></p></div>
+    <p id="hasil-survei" role="status"></p>
+  </form>
+</section>
+<section class="kantor">
+  <div class="kantor-jam"><h2 id="status-jam">Buka setiap hari</h2>
+    <div class="garis-jam" id="garis-jam"><span class="jam-buka"></span><span class="jam-kini"><b id="jam-kini"></b></span></div>
+    <span class="skala" aria-hidden="true"><i>00</i><i>06</i><i>12</i><i>18</i><i>24</i></span>
+    <p>Setiap hari pukul <span data-jam-kantor></span>, termasuk akhir pekan.</p></div>
+  <dl class="kantor-data"><div><dt>Alamat</dt><dd><span class="isi">[alamat lengkap]</span></dd></div><div><dt>WhatsApp</dt><dd><span class="isi">[nomor]</span></dd></div><div><dt>Email</dt><dd><span class="isi">[email]</span></dd></div><div><dt>Instagram</dt><dd><span class="isi">[nama akun]</span></dd></div></dl>
+  <div class="peta-kecil"><iframe title="Peta Karawang Barat" width="600" height="360" loading="lazy" referrerpolicy="no-referrer" src="https://www.google.com/maps?q=Karawang+Barat&z=12&output=embed"></iframe></div>
+  <p class="aksi"><a class="tombol" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Karawang+Barat">Mulai navigasi</a><a class="tautan" href="lokasi.html">Lihat petunjuk arah</a></p>
+</section>
+</main>
+
+<!-- kaki -->
+<footer class="kaki">
+  <p class="logo">Lembayung Raya</p>
+  <p>Dikembangkan oleh <span class="isi">[nama PT]</span>. Kantor pemasaran di <span class="isi">[alamat]</span>.<br>WhatsApp <span class="isi">[nomor]</span>, email <span class="isi">[email]</span>, Instagram <span class="isi">[nama akun]</span>.<br><a class="tautan" href="https://wa.me/" data-wa="Halo, saya ingin tahu tentang rumah di Lembayung Raya.">Chat marketing lewat WhatsApp</a></p>
+  <nav class="kaki-menu" aria-label="Semua halaman"><a href="tipe.html">Tipe rumah</a><a href="fasilitas.html">Fasilitas</a><a href="lokasi.html">Lokasi</a><a href="galeri.html">Galeri</a><a href="kpr.html">Simulasi KPR</a><a href="legalitas.html">Legalitas</a><a href="berita.html">Berita dan panduan</a><a href="tentang.html">Tentang kami</a><a href="kontak.html">Kontak</a><a href="privasi.html">Kebijakan privasi</a></nav>
+  <p class="catatan">Harga, promo, dan ketersediaan unit dapat berubah. Model 3D, denah, dan foto adalah ilustrasi, hasil bangunan dapat berbeda. Foto dari Unsplash. © <span id="tahun">2026</span> <span class="isi">[nama PT]</span></p>
+</footer>
+</body>
+</html>

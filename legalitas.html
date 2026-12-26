@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legalitas dan Keamanan Transaksi Lembayung Raya</title>
+<meta name="description" content="Dokumen yang bisa Anda periksa, langkah sebelum membayar, dan arti PBG, PPJB, AJB, SHGB, dan SHM.">
+<meta property="og:title" content="Legalitas dan Keamanan Transaksi Lembayung Raya">
+<meta property="og:description" content="Dokumen yang bisa Anda periksa, langkah sebelum membayar, dan arti PBG, PPJB, AJB, SHGB, dan SHM.">
+<meta property="og:image" content="foto/hero.webp">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#16215B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2316215B' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF5C42' d='M6 17 16 7l10 10z'/%3E%3Cpath fill='%23E1EBF7' d='M6 19h20v6H6z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/halaman.css">
+<link rel="expect" href="#isi" blocking="render">
+<script src="js/pindah.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha384-e98MX/fxZrUXA/6T+aCptryLfHgR2FpEmWxDbbPloHT0Qg79dEXKdLJ/iwD2lzxs" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js" integrity="sha384-RQrdVij4tV17GVCNldm7ZbzebBRU7iihAQXwoA4F85FcNnzI8ONL7CQz4U/GWj1D" crossorigin="anonymous"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/umum.js"></script>
+<script defer src="js/halaman.js"></script>
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+
+<!-- kepala -->
+<p class="pita-contoh" data-contoh>Contoh template. Proyek, harga, dan unit di sini tidak nyata.</p>
+<header class="kepala">
+  <a class="logo" href="index.html">Lembayung Raya</a>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="tipe.html">Tipe rumah</a>
+    <a href="fasilitas.html">Fasilitas</a>
+    <a href="lokasi.html">Lokasi</a>
+    <a href="kpr.html">Simulasi KPR</a>
+    <a href="legalitas.html" aria-current="page">Legalitas</a>
+  </nav>
+  <a class="ajak" href="kontak.html">
+    <svg viewBox="0 0 44 40" aria-hidden="true">
+      <path class="a-atap" d="M1 18 22 2l21 16z"/><path class="a-dinding" d="M6 18h32v20H6z"/><path class="a-cahaya" d="M16 21h12v17H16z"/>
+      <g class="a-tamu"><circle cy="25.5" r="2.8"/><path d="M-3 29.5h6V38h-6z"/></g>
+      <path class="a-pintu" d="M16 21h12v17H16z"/>
+    </svg>
+    <span class="a-teks"><span><i>Jadwalkan </i>survei</span><span id="status-kantor" aria-hidden="true">Buka 09.00 sampai 17.00</span></span>
+  </a>
+  <button id="tombol-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main id="isi">
+<!-- Surat contoh: menyorot langkah menandai bagian yang dicocokkan -->
+<section class="cek">
+  <div>
+    <h1>Empat hal yang dicek sebelum membayar</h1>
+    <ol id="cek-surat">
+      <li><button type="button"><b>Nomor kavling</b><span>Cocokkan nomor di surat pesanan dengan denah kawasan.</span></button></li>
+      <li><button type="button"><b>Sertifikat dan PBG</b><span>Minta salinannya, lalu cek nomornya di situs resmi.</span></button></li>
+      <li><button type="button"><b>Nama rekening</b><span>Harus sama dengan nama PT. Kami tidak menerima pembayaran lewat rekening pribadi.</span></button></li>
+      <li><button type="button"><b>Kuitansi</b><span>Simpan kuitansi resmi untuk setiap pembayaran.</span></button></li>
+    </ol>
+  </div>
+  <div class="surat" id="surat" role="img" aria-label="Contoh surat pesanan dengan empat bagian yang perlu dicocokkan"><div class="kertas">
+    <p class="surat-judul">Surat pesanan rumah</p><p>Contoh, bukan dokumen asli</p>
+    <div data-cek="0"><span>Kavling</span><b>Blok B-38, tipe Nirmala</b></div>
+    <div data-cek="1"><span>Sertifikat dan PBG</span><b>SHGB No. <span class="isi">[nomor]</span><br>PBG No. <span class="isi">[nomor PBG]</span></b></div>
+    <div data-cek="2"><span>Rekening tujuan</span><b><span class="isi">[bank]</span>, atas nama <span class="isi">[nama PT]</span></b></div>
+    <div data-cek="3"><span>Kuitansi</span><b>Booking fee Rp 5.000.000<br>No. <span class="isi">[nomor kuitansi]</span></b><i>Lunas</i></div>
+    <p class="tanda"><span>Pembeli</span><span><span class="isi">[nama PT]</span></span></p></div></div>
+</section>
+<section class="legalitas">
+  <div class="kepala-bagian"><h2>Dokumen yang bisa Anda periksa</h2><p>Nomornya bisa dicek sendiri di situs resmi. <a class="tautan" href="https://wa.me/" data-wa="Halo, saya ingin meminta salinan dokumen legalitas Lembayung Raya.">Minta salinan dokumen</a></p></div>
+  <div class="meja"><img src="foto/meja.webp" width="2000" height="1333" loading="lazy" decoding="async" alt="" class="kayu"><ul class="berkas">
+      <li class="utama"><h3>Sertifikat</h3><p class="inti">SHGB per unit, dapat ditingkatkan menjadi SHM</p><p>Cocokkan nomor, luas, dan nama pemegang haknya. <a class="tautan" target="_blank" rel="noopener" href="https://www.atrbpn.go.id/">Cek ke BPN</a></p></li>
+      <li><h3>PBG, izin bangunan</h3><p>Nomor <span class="isi">[nomor PBG]</span>, terbit <span class="isi">[tanggal]</span></p><p><a class="tautan" target="_blank" rel="noopener" href="https://simbg.pu.go.id/">Cek di SIMBG</a></p></li>
+      <li><h3>Badan hukum</h3><p><span class="isi">[nama PT]</span>, NIB <span class="isi">[nomor]</span></p><p><a class="tautan" target="_blank" rel="noopener" href="https://ahu.go.id/">Cek PT di AHU Online</a></p></li>
+      <li><h3>Rekening resmi</h3><p><span class="isi">[bank]</span> atas nama <span class="isi">[nama PT]</span></p><p>Kami tidak menerima pembayaran lewat rekening pribadi.</p></li>
+    </ul></div>
+</section>
+<section class="istilah" id="istilah">
+  <h2>Arti singkatan di dokumen rumah</h2>
+  <div class="istilah-huruf"><button type="button">PBG</button><button type="button">PPJB</button><button type="button">AJB</button><button type="button">SHGB</button><button type="button">SHM</button></div>
+  <div class="istilah-arti">
+    <p data-arti><b>Persetujuan Bangunan Gedung.</b> Izin mendirikan bangunan, menggantikan IMB.</p>
+    <p data-arti><b>Perjanjian Pengikatan Jual Beli.</b> Ditandatangani sebelum AJB, biasanya saat rumah belum selesai atau pembayaran belum lunas.</p>
+    <p data-arti><b>Akta Jual Beli.</b> Dibuat di hadapan PPAT. Akta ini menjadi dasar balik nama sertifikat.</p>
+    <p data-arti><b>Sertifikat Hak Guna Bangunan.</b> Berlaku untuk jangka waktu tertentu dan dapat diperpanjang.</p>
+    <p data-arti><b>Sertifikat Hak Milik.</b> Tanpa batas waktu. SHGB rumah tinggal dapat ditingkatkan menjadi SHM di kantor pertanahan.</p>
+  </div>
+</section>
+</main>
+
+<!-- kaki -->
+<footer class="kaki">
+  <p class="logo">Lembayung Raya</p>
+  <p>Dikembangkan oleh <span class="isi">[nama PT]</span>. Kantor pemasaran di <span class="isi">[alamat]</span>.<br>WhatsApp <span class="isi">[nomor]</span>, email <span class="isi">[email]</span>, Instagram <span class="isi">[nama akun]</span>.<br><a class="tautan" href="https://wa.me/" data-wa="Halo, saya ingin tahu tentang rumah di Lembayung Raya.">Chat marketing lewat WhatsApp</a></p>
+  <nav class="kaki-menu" aria-label="Semua halaman"><a href="tipe.html">Tipe rumah</a><a href="fasilitas.html">Fasilitas</a><a href="lokasi.html">Lokasi</a><a href="galeri.html">Galeri</a><a href="kpr.html">Simulasi KPR</a><a href="legalitas.html">Legalitas</a><a href="berita.html">Berita dan panduan</a><a href="tentang.html">Tentang kami</a><a href="kontak.html">Kontak</a><a href="privasi.html">Kebijakan privasi</a></nav>
+  <p class="catatan">Harga, promo, dan ketersediaan unit dapat berubah. Model 3D, denah, dan foto adalah ilustrasi, hasil bangunan dapat berbeda. Foto dari Unsplash. © <span id="tahun">2026</span> <span class="isi">[nama PT]</span></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeri Foto Lembayung Raya</title>
+<meta name="description" content="Foto tampak depan, interior, kawasan, dan progres pembangunan Lembayung Raya.">
+<meta property="og:title" content="Galeri Foto Lembayung Raya">
+<meta property="og:description" content="Foto tampak depan, interior, kawasan, dan progres pembangunan Lembayung Raya.">
+<meta property="og:image" content="foto/hero.webp">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#16215B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2316215B' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF5C42' d='M6 17 16 7l10 10z'/%3E%3Cpath fill='%23E1EBF7' d='M6 19h20v6H6z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/halaman.css">
+<link rel="expect" href="#isi" blocking="render">
+<script src="js/pindah.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha384-e98MX/fxZrUXA/6T+aCptryLfHgR2FpEmWxDbbPloHT0Qg79dEXKdLJ/iwD2lzxs" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js" integrity="sha384-RQrdVij4tV17GVCNldm7ZbzebBRU7iihAQXwoA4F85FcNnzI8ONL7CQz4U/GWj1D" crossorigin="anonymous"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/umum.js"></script>
+<script defer src="js/halaman.js"></script>
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+
+<!-- kepala -->
+<p class="pita-contoh" data-contoh>Contoh template. Proyek, harga, dan unit di sini tidak nyata.</p>
+<header class="kepala">
+  <a class="logo" href="index.html">Lembayung Raya</a>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="tipe.html">Tipe rumah</a>
+    <a href="fasilitas.html">Fasilitas</a>
+    <a href="lokasi.html">Lokasi</a>
+    <a href="kpr.html">Simulasi KPR</a>
+    <a href="legalitas.html">Legalitas</a>
+  </nav>
+  <a class="ajak" href="kontak.html">
+    <svg viewBox="0 0 44 40" aria-hidden="true">
+      <path class="a-atap" d="M1 18 22 2l21 16z"/><path class="a-dinding" d="M6 18h32v20H6z"/><path class="a-cahaya" d="M16 21h12v17H16z"/>
+      <g class="a-tamu"><circle cy="25.5" r="2.8"/><path d="M-3 29.5h6V38h-6z"/></g>
+      <path class="a-pintu" d="M16 21h12v17H16z"/>
+    </svg>
+    <span class="a-teks"><span><i>Jadwalkan </i>survei</span><span id="status-kantor" aria-hidden="true">Buka 09.00 sampai 17.00</span></span>
+  </a>
+  <button id="tombol-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main id="isi">
+<section class="galeri">
+  <div class="galeri-atas"><h1>Foto rumah dan progres pembangunan</h1>
+    <div class="saring-foto" role="group" aria-label="Saring foto"><button type="button" data-kategori="">Semua <small></small></button><button type="button" data-kategori="eksterior">Eksterior <small></small></button><button type="button" data-kategori="interior">Interior <small></small></button><button type="button" data-kategori="kawasan">Kawasan <small></small></button><button type="button" data-kategori="progres">Progres <small></small></button></div></div>
+  <div class="galeri-foto" id="galeri-foto"><figure data-jenis="eksterior" style="--r:1.333"><button type="button" aria-label="Perbesar: Rumah dua lantai berwarna putih"><img src="foto/nirmala.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Rumah dua lantai berwarna putih"></button><figcaption>Tampak depan tipe Nirmala, gambar rancangan</figcaption></figure><figure data-jenis="interior" style="--r:1.333"><button type="button" aria-label="Perbesar: Ruang makan dengan meja kayu dan jendela ke arah taman"><img src="foto/ruang-keluarga.webp" width="1400" height="1050" loading="lazy" decoding="async" alt="Ruang makan dengan meja kayu dan jendela ke arah taman"></button><figcaption>Ruang makan rumah contoh. Perabot tidak termasuk.</figcaption></figure><figure data-jenis="eksterior" style="--r:0.867"><button type="button" aria-label="Perbesar: Rumah dua lantai berlapis kayu"><img src="foto/survei-pradana.webp" width="1300" height="1500" loading="lazy" decoding="async" alt="Rumah dua lantai berlapis kayu"></button><figcaption>Tampak depan tipe Pradana, gambar rancangan</figcaption></figure><figure data-jenis="kawasan" style="--r:1.333"><button type="button" aria-label="Perbesar: Deretan rumah beratap merah dari udara"><img src="foto/kawasan.webp" width="1400" height="1050" loading="lazy" decoding="async" alt="Deretan rumah beratap merah dari udara"></button><figcaption>Kawasan dari udara, foto contoh</figcaption></figure><figure data-jenis="kawasan" style="--r:1.111"><button type="button" aria-label="Perbesar: Kolam renang dan kursi santai"><img src="foto/fas-kolam.webp" width="1200" height="1080" loading="lazy" decoding="async" alt="Kolam renang dan kursi santai"></button><figcaption>Kolam renang</figcaption></figure><figure data-jenis="interior" style="--r:1.333"><button type="button" aria-label="Perbesar: Kamar tidur dengan jendela tinggi"><img src="foto/kamar.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Kamar tidur dengan jendela tinggi"></button><figcaption>Kamar utama rumah contoh. Perabot tidak termasuk.</figcaption></figure><figure data-jenis="progres" style="--r:1.333"><button type="button" aria-label="Perbesar: Dinding bata rumah dengan perancah"><img src="foto/progres.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Dinding bata rumah dengan perancah"></button><figcaption>Pemasangan dinding, <span class="isi">[bulan dan tahun]</span></figcaption></figure><figure data-jenis="eksterior" style="--r:1.333"><button type="button" aria-label="Perbesar: Rumah satu lantai dengan carport"><img src="foto/kirana.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Rumah satu lantai dengan carport"></button><figcaption>Tampak depan tipe Kirana, gambar rancangan</figcaption></figure><figure data-jenis="interior" style="--r:1.333"><button type="button" aria-label="Perbesar: Dapur kayu terang dengan pintu ke taman"><img src="foto/dapur.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Dapur kayu terang dengan pintu ke taman"></button><figcaption>Dapur rumah contoh. Perabot tidak termasuk.</figcaption></figure><figure data-jenis="kawasan" style="--r:1.111"><button type="button" aria-label="Perbesar: Perosotan di bawah pohon rindang"><img src="foto/fas-bermain.webp" width="1200" height="1080" loading="lazy" decoding="async" alt="Perosotan di bawah pohon rindang"></button><figcaption>Taman bermain</figcaption></figure><figure data-jenis="eksterior" style="--r:1.000"><button type="button" aria-label="Perbesar: Pintu kayu tinggi di sisi depan rumah"><img src="foto/hero.webp" width="1500" height="1500" loading="lazy" decoding="async" alt="Pintu kayu tinggi di sisi depan rumah"></button><figcaption>Pintu depan rumah contoh</figcaption></figure><figure data-jenis="kawasan" style="--r:1.333"><button type="button" aria-label="Perbesar: Jalur pejalan kaki di taman"><img src="foto/jalur.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Jalur pejalan kaki di taman"></button><figcaption>Jalur jalan kaki</figcaption></figure><figure data-jenis="eksterior" style="--r:1.333"><button type="button" aria-label="Perbesar: Rumah dua lantai dengan carport lebar"><img src="foto/pradana.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Rumah dua lantai dengan carport lebar"></button><figcaption>Carport tipe Pradana, gambar rancangan</figcaption></figure><figure data-jenis="kawasan" style="--r:1.111"><button type="button" aria-label="Perbesar: Ruang pertemuan dengan deretan kursi"><img src="foto/fas-ruang-warga.webp" width="1200" height="1080" loading="lazy" decoding="async" alt="Ruang pertemuan dengan deretan kursi"></button><figcaption>Ruang warga</figcaption></figure><figure data-jenis="progres" style="--r:0.800"><button type="button" aria-label="Perbesar: Tangan memegang kunci di depan pintu rumah"><img src="foto/langkah-kunci.webp" width="800" height="1000" loading="lazy" decoding="async" alt="Tangan memegang kunci di depan pintu rumah"></button><figcaption>Serah terima kunci, foto contoh</figcaption></figure><figure data-jenis="kawasan" style="--r:1.111"><button type="button" aria-label="Perbesar: Pos jaga dengan palang"><img src="foto/fas-gerbang.webp" width="1200" height="1080" loading="lazy" decoding="async" alt="Pos jaga dengan palang"></button><figcaption>Gerbang kawasan</figcaption></figure></div>
+  <dialog id="lihat-foto" aria-label="Foto diperbesar"><img src="foto/hero.webp" width="1500" height="1500" alt=""><div><p></p><div class="kendali"><button type="button" data-foto="-1">Sebelumnya</button><button type="button" data-foto="1">Berikutnya</button><button type="button" id="tutup-foto">Tutup</button></div></div></dialog>
+</section>
+<section class="ajakan"><h2>Foto tidak menunjukkan semuanya</h2><p>Ukuran ruang dan arah cahaya lebih mudah dinilai di dalam rumahnya.</p><div class="aksi"><a class="tombol" href="kontak.html">Jadwalkan survei</a><a class="tautan" href="https://wa.me/" data-wa="Halo, saya ingin meminta foto progres terbaru Lembayung Raya.">Minta foto progres terbaru</a></div></section>
+</main>
+
+<!-- kaki -->
+<footer class="kaki">
+  <p class="logo">Lembayung Raya</p>
+  <p>Dikembangkan oleh <span class="isi">[nama PT]</span>. Kantor pemasaran di <span class="isi">[alamat]</span>.<br>WhatsApp <span class="isi">[nomor]</span>, email <span class="isi">[email]</span>, Instagram <span class="isi">[nama akun]</span>.<br><a class="tautan" href="https://wa.me/" data-wa="Halo, saya ingin tahu tentang rumah di Lembayung Raya.">Chat marketing lewat WhatsApp</a></p>
+  <nav class="kaki-menu" aria-label="Semua halaman"><a href="tipe.html">Tipe rumah</a><a href="fasilitas.html">Fasilitas</a><a href="lokasi.html">Lokasi</a><a href="galeri.html">Galeri</a><a href="kpr.html">Simulasi KPR</a><a href="legalitas.html">Legalitas</a><a href="berita.html">Berita dan panduan</a><a href="tentang.html">Tentang kami</a><a href="kontak.html">Kontak</a><a href="privasi.html">Kebijakan privasi</a></nav>
+  <p class="catatan">Harga, promo, dan ketersediaan unit dapat berubah. Model 3D, denah, dan foto adalah ilustrasi, hasil bangunan dapat berbeda. Foto dari Unsplash. © <span id="tahun">2026</span> <span class="isi">[nama PT]</span></p>
+</footer>
+</body>
+</html>
